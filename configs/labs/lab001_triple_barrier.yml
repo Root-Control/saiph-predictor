@@ -1,0 +1,16 @@
+lab_id: lab001_triple_barrier
+symbol: BTCUSDT
+tf: 15m  # informational only in CONTRACT_0001
+
+labeler:
+  kind: triple_barrier
+  config:
+    horizon_bars: 16
+    atr_period: 14
+    sl_atr_mult: 1.0
+    tp1_atr_mult: 1.0
+    tp2_atr_mult: 2.0
+    entry_ref: CLOSE
+    tp1_fraction: 0.5
+    tp2_fraction: 0.5
+
