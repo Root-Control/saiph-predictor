@@ -39,6 +39,11 @@ ENV/
 htmlcov/
 .tox/
 
+# Linters/Type checkers
+.ruff_cache/
+.mypy_cache/
+.pyright/
+
 # OS
 .DS_Store
 Thumbs.db
